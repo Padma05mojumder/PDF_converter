@@ -1,0 +1,61 @@
+body{
+  margin-top: 0;
+  margin-left: 0;
+}
+/*Header styling start*/
+#header{
+  height:20%;
+  width:100%;
+  border-style: solid;
+  border-width: 0.31rem;
+  border-image: linear-gradient(0.10turn,rgb(132, 33, 33),rgb(240, 175, 185))1;
+}
+#theme_mode{
+  border-radius: 1.5rem;
+  width: 6.2vw;
+  height:2vw;
+  background-color: rgb(13, 172, 172);
+}
+#header_container{
+  display: flex;
+  justify-content:space-between;
+  align-items:center;
+  width:25%;
+  margin-left:70% ;
+}
+#header_container>p{ /*styling of "about us" and "contact us"*/
+  font-size: 1.3vw;
+}
+ /*Styling of day-night bar*/
+#mode{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/*Styling of day-night bar button*/
+#circle{ 
+  width:1.5%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background-color: rgb(249, 249, 14);
+  position:absolute;
+  margin-right:4%;
+  cursor: pointer;
+}
+/*Header styling end*/
+.bar_animation{
+  animation: bar_move 0.1s ease-in forwards ;
+  animation-direction: alternate;
+}
+@keyframes bar_move{
+  from{margin-right:4%;}
+  to{margin-left:8%;}
+}
+.bar_reverse_animation{
+  animation: bar_reverse_move 0.1s ease-in forwards ;
+  animation-direction: alternate;
+}
+@keyframes bar_reverse_move{
+  from{margin-left:8%;}
+  to{margin-right:4%;}
+}
