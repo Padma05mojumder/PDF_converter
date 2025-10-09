@@ -1,6 +1,7 @@
 body{
   margin-top: 0;
   margin-left: 0;
+  background-color: rgb(255,243,243,1);
 }
 /*Header styling start*/
 #header{
@@ -62,16 +63,7 @@ body{
 
 
 
-/* web_mainContainer part start */
-.web_mainContainer{
-  height: 100vh;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-
-  background-color: rgb(255,243,243,1);
-  border: 0.31rem solid rgb(255,243,243,1);
-}
+/* body part stylling start */
 .logo_box{
   height: 15vh;
   width: 100%;
@@ -129,7 +121,6 @@ body{
   align-self: start;
   position: relative;
   left: 12vw;
-  top: -2vh;
   z-index: 1;
 
   margin: 0;
@@ -138,6 +129,7 @@ body{
 }
 .upload_box{ /* Upload box styling */
   height: 50vh;
+  max-height: 40vh;
   width: 100%;
 
   display: flex;
@@ -145,11 +137,13 @@ body{
   align-items: center;
   text-align: center;
 
-  background-color: rgb(255,243,243,1);
+  background-color: transparent;
 }
 .upload_innerbox{
-  height: 100%;
-  width: 80vh;
+  height: 90%;
+  width: 50%;
+  max-height: 70%;
+  max-width: 40%;
 
   display: flex;
   flex-direction: column;
@@ -172,8 +166,10 @@ body{
 .upload_innerbox input{
   margin: 0;
   color: thistle;
+  background-color: yellowgreen;
   font-size: 1vw;
   font-family: Arial, sans-serif;
   text-align: justify;
 }
+
 /* Web body styling end */
