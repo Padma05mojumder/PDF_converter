@@ -59,3 +59,121 @@ body{
   from{margin-left:8%;}
   to{margin-right:4%;}
 }
+
+
+
+/* web_mainContainer part start */
+.web_mainContainer{
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+
+  background-color: rgb(255,243,243,1);
+  border: 0.31rem solid rgb(255,243,243,1);
+}
+.logo_box{
+  height: 15vh;
+  width: 100%;
+
+  margin-top: 1vh;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  position: relative;
+  top: 0;
+  justify-content: flex-end;
+
+  background-color: transparent;
+}
+.logo{
+  height: 15vh;
+  width: 10vw;
+
+  border: .2vw dashed rgb(41, 13, 13);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo p{
+  font-size: 1vw;
+  font-family: Arial, sans-serif;
+}
+.text_part{ /* Text part styling */
+  height: 20vh;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: transparent;
+}
+.text_part #p1{
+  font: 2vw Garamond, serif;
+
+  display: flex;
+  justify-content: flex-start;
+  align-self: start;
+  position: relative;
+  left: 6vw;
+
+  color: rgb(10,101,220,1);
+}
+.text_part #p2{
+  font: 3.5vw Times New Roman, serif;
+
+  display: flex;
+  justify-content: flex-start;
+  align-self: start;
+  position: relative;
+  left: 12vw;
+  top: -2vh;
+  z-index: 1;
+
+  margin: 0;
+
+  color: rgb(255,49,241,1);
+}
+.upload_box{ /* Upload box styling */
+  height: 50vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background-color: rgb(255,243,243,1);
+}
+.upload_innerbox{
+  height: 100%;
+  width: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  top: 5vh;
+  z-index: 1;
+
+  color: rgb(29,116,255,1);
+  background-color: rgb(255, 255, 255);
+  border: .45vh solid rgb(255,115,246,1);
+  border-radius: 3vw;
+
+  font-size: 2vw;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+.upload_innerbox input{
+  margin: 0;
+  color: thistle;
+  font-size: 1vw;
+  font-family: Arial, sans-serif;
+  text-align: justify;
+}
+/* Web body styling end */
